@@ -36,5 +36,3 @@ The work extends an initial hybrid search system (parameter filtering + image-ba
 - PyTorch  
 - NumPy / Pandas  
 - Scikit-learn  
-
-## 📂 Project Structure
